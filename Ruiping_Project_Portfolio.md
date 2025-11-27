@@ -4,5 +4,6 @@
 ## [Arista DPPM Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Arista_DPPM_Report.md) Power BI / Paginated report / Store Procedure
 ## [PBI Governance](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PBI%20Governance.md) ETL / Python
 ## [Paginated Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Paginated_report.md) Paginated Report
+## [Power BI Best Practice]
 # Mingyuan Cloud
 ## [Major Operation](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Major%20Operation.md) Power BI / ETL 
