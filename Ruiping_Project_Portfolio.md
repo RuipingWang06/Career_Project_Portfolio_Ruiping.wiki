@@ -36,6 +36,14 @@ This project gave our vendor Arista clear visibility into how their **materials*
 **Skills**
 Paginated Report, Store Procedure
 
-## [Paginated Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Paginated_report.md) 
+## [3510 Work Lot Detail (HU Listing with Sublot Sort)](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Paginated_report.md)
+This requirement came from a **Tableau-to-Power BI migration** project.  
+We built the report as a **paginated report** rather than a standard Power BI table because paginated reports can be **printed directly**. In contrast, Power BI tables must be **exported to Excel** for printing, which creates a risk of **data changes** if users modify the file.  
+Building the paginated report also ensured **100% accurate data** for the **logistics team**, enabling them to verify **item deliveries** at the **plant** without Excel-related risks.
+
+We built the report on the **semantic model** to keep the logic **centralized**, since the model is shared by other summary reports. However, this introduced a new **challenge**: the semantic model contains **M parameters** in Power Query, which function like **stored procedures**. Because no online solution existed for creating a paginated report in this setup, I had to **solve the problem independently**. 
+
+**Skills**
+Paginated Report
 
 # Contact Me
