@@ -20,7 +20,6 @@ The finance team at Jabil did not have a **unified** and **transparent** view of
 With this structure in place, we **improved cash utilization by 5–15%**, **shortened payment cycles by 10–20%**, **enhanced process stability**, and uncovered **major cost-saving opportunities** across the organization.
 
 **Skills**
-
 Power BI, SQL
 
 ## [Major Operation](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Major%20Operation.md) 
