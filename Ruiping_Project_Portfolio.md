@@ -30,6 +30,12 @@ We built an **Azure-hosted Docker pipeline** where **Python** extracts metadata 
 ETL, Python
 
 ## [Arista DPPM Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Arista_DPPM_Report.md) 
+
+This project gave our vendor Arista clear visibility into how their **materials** were used and where **defects** occurred, enabling them to analyze failures and improve their **supply strategy**.
+
+**Skills**
+Paginated Report
+
 ## [Paginated Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Paginated_report.md) 
 
 # Contact Me
