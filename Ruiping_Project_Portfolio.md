@@ -34,7 +34,7 @@ ETL, Python
 This project gave our vendor Arista clear visibility into how their **materials** were used and where **defects** occurred, enabling them to analyze failures and improve their **supply strategy**.
 
 **Skills**
-Paginated Report
+Paginated Report, Store Procedure
 
 ## [Paginated Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Paginated_report.md) 
 
