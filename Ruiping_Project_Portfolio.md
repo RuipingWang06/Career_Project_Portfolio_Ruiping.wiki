@@ -23,7 +23,10 @@ Power BI
 ## [Major Operation](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Major%20Operation.md) 
 ## [PBI Governance](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PBI%20Governance.md)
 
-This project improves visibility and governance across **1,000+ Power BI reports** by enabling proactive monitoring of **usage**, **performance**, and **best-practice compliance**. We built an **Azure-hosted Docker pipeline** where **Python** extracts metadata through **Microsoft AIP**, loads it into **AWS S3**, and feeds **Snowflake models** that power centralized analytics dashboards.
+This ongoing project is to improve visibility and governance across more than **1,000 Power BI reports** at Jabil. 
+We built an **Azure-hosted Docker pipeline** where **Python** extracts metadata via **Microsoft AIP**, loads it into **AWS S3**, and integrates it into **Snowflake models** to support centralized analytics.
+
+These dashboards enable proactive monitoring of **usage**, **performance**, and **best-practice compliance**, helping identify **non-compliant workspaces**, diagnose **root-cause issues**, and drive **developer optimization**.
 
 ## [Arista DPPM Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Arista_DPPM_Report.md) 
 ## [Paginated Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Paginated_report.md) 
