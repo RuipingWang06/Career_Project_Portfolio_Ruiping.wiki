@@ -58,7 +58,7 @@ This project provided Jabil’s vendor **Arista** with clear visibility into **m
 **Skills**
 **Paginated Report, Store Procedure**
 
-## [3510 Work Lot Detail (HU Listing with Sublot Sort)](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/3510%20Work%20Lot%20Detail%20(HU%20Listing%20with%20Sublot%20Sort).md)
+## [Work Lot Detail](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/3510%20Work%20Lot%20Detail%20(HU%20Listing%20with%20Sublot%20Sort).md)
 This requirement originated from a **Tableau-to-Power BI migration** initiative where the logistics team needed a report that could be **printed reliably** without the risk of data being altered in exported files.  
 To meet this need, we implemented the solution as a **paginated report**, which supports **direct printing**, avoiding the common Excel-based workflow that can introduce **data integrity issues**.
 
