@@ -48,7 +48,7 @@ Paginated Report, Store Procedure
 This requirement originated from a **Tableau-to-Power BI migration** initiative where the logistics team needed a report that could be **printed reliably** without the risk of data being altered in exported files.  
 To meet this need, we implemented the solution as a **paginated report**, which supports **direct printing**, avoiding the common Excel-based workflow that can introduce **data integrity issues**.
 
-The report had to be built on a shared **semantic model** to keep all business logic **centralized** across multiple summary reports. However, the model included **M parameters** in Power Query—functioning like **stored procedures**—and there was **no existing guidance** on how to integrate paginated reports with this architecture.  
+The report had to be built on a shared **semantic model** to keep all business logic **centralized** across multiple summary reports. However, the model included **M parameters** in Power Query functioning like **stored procedures** and there was **no existing guidance** on how to integrate paginated reports with this architecture.  
 I ultimately **designed and solved the technical approach independently**, enabling the report to run correctly without breaking model dependencies.
 
 **Skills**
