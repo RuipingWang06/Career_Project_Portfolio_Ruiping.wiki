@@ -1,7 +1,7 @@
 # About Me
 Detail-oriented and results-driven **BI professional** with 6+ years of experience delivering **enterprise-scale reporting** and **analytics solutions**. Strong in **requirements analysis**, **data validation**, and **stakeholder alignment** to ensure accuracy and measurable **business impact**. Proficient in **Power BI**, **SQL**, and **data modeling**, with a proven ability to solve complex problems and design intuitive, user-friendly reports. Successfully improved **report performance by 80%** on **4B+-row datasets** while maintaining accuracy, consistency, and supporting **data-driven decision-making**.
 
-[Resume](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Ruiping%20Wang%20(Ashleigh)%20%E2%80%93%20BI%20Analyst%20Authorized%20to%20Work%20%20No%20Sponsorship%20Needed.pdf)
+[Resume Download](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Ruiping%20Wang%20(Ashleigh)%20%E2%80%93%20BI%20Analyst%20Authorized%20to%20Work%20%20No%20Sponsorship%20Needed.pdf)
 
 # Skills
 
