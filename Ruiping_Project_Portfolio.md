@@ -63,7 +63,9 @@ I ultimately **designed and solved the technical approach independently**, enabl
 **Paginated Report**
 
 # Contact Me
-[LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/) . **Phone: 917-385-8193** . **Email: Ruipingwang06@gmail.com** 
+* [LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/) 
+* **Phone: 917-385-8193** 
+* **Email: Ruipingwang06@gmail.com** 
 
 
 
