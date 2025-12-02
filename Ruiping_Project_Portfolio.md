@@ -64,6 +64,8 @@ I ultimately **designed and solved the technical approach independently**, enabl
 
 # Contact Me
 [LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/)
+
 917-385-8193 
+
 Ruipingwang06@gmail.com 
 
