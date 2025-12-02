@@ -21,6 +21,13 @@ With this structure in place, we **improved cash utilization by 5–15%**, **sho
 Power BI
 
 ## [Major Operation](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Major%20Operation.md) 
+
+This was the largest project in 2022 at the Mingyuan **Shanghai branch** for our client **Poly**. The scope included both an **ERP system upgrade** and **BI report development**.
+The objective was to consolidate critical business metrics from **four ERP systems** (Sales, Cost, Planning, and Master Data) plus manual inputs into a **single, consistent dashboard**. This allowed all **11 regional companies** to use unified **metric definitions** and make faster, **data-driven decisions**.
+
+**Skills**
+ETL, Power BI
+
 ## [PBI Governance](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PBI%20Governance.md)
 
 This ongoing project aims to enhance visibility and governance across more than **1,000 Power BI reports** at Jabil.  
