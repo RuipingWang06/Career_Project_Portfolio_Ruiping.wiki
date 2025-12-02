@@ -6,14 +6,12 @@ Detail-oriented and results-driven **BI professional** with 6+ years of experien
 # Skills
 
 **Proficient**
-
 - **BI Tools** : Power BI, Report Builder, SSRS
 - **Databases & Programing language** : SQL Server, Snowflake, Shell, PL-SQL, Hive, HDFS, AWS S3.
 - **Data Engineering & ETL**: Data Modeling ,Star schema/snow schema, ETL Development.
 - **Tools & Platforms**:ERP, Linux , Azure DevOps, Agile, DAX Studio, Tabular Editor
 
 **Familiar**
- 
 - **BI Tools** : Tableau, Quicksight, Power Apps, Power Automate.
 - **Databases & Programing language** : Python, AWS S3.
 - **Data Engineering & ETL**: Data Modeling ,Star schema/snow schema, ETL Development.
