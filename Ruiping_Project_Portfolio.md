@@ -1,6 +1,15 @@
 # About Me
+Detail-oriented and results-driven BI professional with 6+ years of experience delivering enterprise-scale reporting and analytics solutions.
+Strong in requirements analysis, data validation, and stakeholder alignment to ensure accuracy and business impact. Proficient in Power
+BI, SQL, and data modeling, with a proven ability to solve complex problems and design intuitive, user-friendly reports. Improved report
+performance by 80% on 4B+ row datasets while maintaining accuracy and consistency to support data-driven decision-making.
 
 # Skills
+
+- **BI Tools** :  Power BI, SSRS, Report Builder, Tableau, Quicksight, Power Apps, Power Automate.
+- **Databases & Programing language** : Python, SQL Server, Snowflake, Oracle, Hive, HDFS, AWS S3.
+- **Data Engineering & ETL**: Data Modeling ,Star schema/snow schema, ETL Development.
+- **Tools & Platforms**: Linux ,GitHub, Azure DevOps, Saas, Agile,DAX Studio, Tabular Editor, Informatica, Power Platform 
 
 # Featured Project
 
