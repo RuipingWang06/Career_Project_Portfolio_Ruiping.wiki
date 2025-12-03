@@ -13,7 +13,7 @@ Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to
 
 # Featured Project
 
-## [Operation - Buyer Execution Metric](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Buyer_Execution_Metric.md) 
+## [Supply Chain - Buyer Execution Metric](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Buyer_Execution_Metric.md) 
 
 Across 100+ Jabil plants, the lack of a **unified approach** to identify **urgent, unexecuted POs** caused **delivery delays**, **unnecessary purchases**, and recurring **multi-million-dollar losses**.
 This solution **improved early-risk detection by 30–40%**, **reduced delays and excess spending**, **standardized workflows globally**, and strengthened **buyer accountability** through a Power App for logging un-execution reasons.
