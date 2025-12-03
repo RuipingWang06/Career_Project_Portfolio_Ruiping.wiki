@@ -19,7 +19,7 @@ This solution **improved early-risk detection by 30–40%**, **reduced delays an
 **Skills**
 **Power BI, Power APP**
 
-## [Power BI Governance](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PBI%20Governance.md)
+## [Power BI metadata Governance](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PBI%20Governance.md)
 
 This ongoing project aims to enhance visibility and governance across more than **1,000 Power BI reports** at Jabil.  
 We built an **Azure-hosted Docker pipeline** where **Python** extracts metadata via **Microsoft AIP**, loads it into **AWS S3**, and integrates it into **Snowflake models** to support centralized analytics. These dashboards monitor **usage**, **performance**, and **best-practice compliance**, enabling us to identify **non-compliant workspaces**, diagnose **root-cause issues**, and drive **developer optimization**.
