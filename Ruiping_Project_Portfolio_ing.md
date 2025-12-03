@@ -19,6 +19,14 @@ This solution **improved early-risk detection by 30–40%**, **reduced delays an
 **Skills**
 **Power BI, Power APP**
 
+## [Finance - Free Cash Flow](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Free_Cash_Flow.md) 
+
+The finance team at Jabil did not have a **unified** and **transparent** view of the full **PO-to-AP process**. Without visibility across **PO**, **GR**, **IR**, and **AP**, it was difficult to monitor **execution quality**, which resulted in **inefficient cash usage**, **delayed payments**, and repeated **multi-million-dollar financial losses**.
+With this structure in place, we **improved cash utilization by 5–15%**, **shortened payment cycles by 10–20%**, **enhanced process stability**, and uncovered **major cost-saving opportunities** across the organization.
+
+**Skills**
+**Power BI**
+
 ## [Power BI Metadata Governance](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PBI%20Governance.md)
 
 This ongoing project aims to enhance visibility and governance across more than **1,000 Power BI reports** at Jabil.  
