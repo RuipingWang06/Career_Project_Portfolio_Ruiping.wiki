@@ -3,8 +3,6 @@
 Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to convert 
 **complex business rules** into accurate **SQL logic** and **intuitive reports**.
 
-[Resume Download](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Ruiping%20Wang%20(Ashleigh)%20%E2%80%93%20BI%20Analyst%20Authorized%20to%20Work%20%20No%20Sponsorship%20Needed.pdf)
-
 # Skills
 - **BI Tools** : Power BI, Report Builder, SSRS
 - **Databases & Programing language** : SQL Server, Snowflake, Shell, PL-SQL, Hive, Spark.
@@ -41,3 +39,5 @@ This project provided Jabil’s vendor **Arista** with clear visibility into **m
 * [LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/) 
 * **Phone: 917-385-8193** 
 * **Email: Ruipingwang06@gmail.com** 
+
+# [Resume Download](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Ruiping%20Wang%20(Ashleigh)%20%E2%80%93%20BI%20Analyst%20Authorized%20to%20Work%20%20No%20Sponsorship%20Needed.pdf)
