@@ -6,7 +6,6 @@ Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to
 [Resume Download](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Ruiping%20Wang%20(Ashleigh)%20%E2%80%93%20BI%20Analyst%20Authorized%20to%20Work%20%20No%20Sponsorship%20Needed.pdf)
 
 # Skills
-**Proficient**
 - **BI Tools** : Power BI, Report Builder, SSRS
 - **Databases & Programing language** : SQL Server, Snowflake, Shell, PL-SQL, Hive, Spark.
 - **Data Engineering & ETL**: Data Modeling ,Star schema/snow schema, ETL Development.
