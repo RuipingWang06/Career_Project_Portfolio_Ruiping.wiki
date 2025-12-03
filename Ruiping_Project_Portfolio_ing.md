@@ -11,13 +11,21 @@ Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to
 
 # Featured Project
 
-## [Supply Chain - Buyer Execution Metric](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Buyer_Execution_Metric.md) 
+## [Supply Chain - Buyer Execution Metrics – Global PO Risk Detection System](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Buyer_Execution_Metric.md) 
 
-Across 100+ Jabil plants, the lack of a **unified approach** to identify **urgent, unexecuted POs** caused **delivery delays**, **unnecessary purchases**, and recurring **multi-million-dollar losses**.
-This solution **improved early-risk detection by 30–40%**, **reduced delays and excess spending**, **standardized workflows globally**, and strengthened **buyer accountability** through a Power App for logging un-execution reasons.
+**Role:** BI Developer   
+**Tech Stack:** Power BI, Power Apps, Snowflake, DAX, Power Query, Data Model, Deployment Pipelines, M-Parameters  
+**Timeline:** 2022 (Jabil – Global Procurement)
 
-**Skills**
-**Power BI, Power APP**
+A global BI + workflow solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs)**.
+
+Before this project, the lack of a **unified risk-identification process** caused:
+
+- Delivery delays  
+- Unnecessary or duplicate purchases  
+- Recurring **multi-million-dollar losses**
+
+This solution became part of Jabil’s **global procurement operating model**.
 
 ## [Finance - Free Cash Flow](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Free_Cash_Flow.md) 
 
