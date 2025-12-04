@@ -65,20 +65,25 @@ This platform enables BI leaders to **identify governance gaps**, conduct **root
 
 ## Project Overview
 
-A vendor-facing **product traceability solution** built to give Arista full visibility into how their materials were consumed and where defects occurred across Jabil’s production process.  
-This platform enabled Arista to analyze failure patterns, improve their supply strategy, and enhance overall component quality.
+**Role:** Power BI Developer / Data Engineer  
+**Tech Stack:** Power BI, SQL Server, Stored Procedures, ETL, SSRS / Paginated Reports  
+**Timeline:** (Jabil – Product Traceability)
 
-To deliver this solution, I worked in a hybrid BI + data engineering role and contributed to multiple parts of the pipeline:
+---
 
-- Reviewed the **BRD** and identified misalignment between business requirements and available data  
-- Clarified lifecycle logic and **redesigned the end-to-end data flow**  
-- Developed **stored procedures** to extract, clean, and transform daily production and defect data  
-- Built an **internal Power BI dashboard** for performance and defect monitoring  
-- Delivered an **external paginated report** for Arista to support vendor-side analysis and close the traceability loop
+## Project Overview
 
-This work established a reliable, scalable traceability framework that strengthened vendor collaboration and improved supply chain transparency.
+A vendor-facing **traceability solution** that gave Arista clear visibility into material usage and defect locations across Jabil’s production lines, enabling them to analyze failures and improve supply quality.
 
+Key contributions:
 
+- Identified gaps between the BRD and actual data, and clarified the correct business logic  
+- Redesigned the **end-to-end data flow** to support accurate component-to-defect mapping  
+- Developed **stored procedures** to load clean, daily production and defect data  
+- Built an **internal Power BI dashboard** for traceability monitoring  
+- Delivered an **external paginated report** for Arista to support vendor analysis
+
+This solution strengthened vendor collaboration and improved supply chain transparency.
 
 # Contact Me
 * [LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/) 
