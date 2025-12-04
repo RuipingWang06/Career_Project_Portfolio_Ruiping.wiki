@@ -3,11 +3,12 @@
 Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to convert 
 **complex business rules** into accurate **SQL logic** and **intuitive reports**.
 
-# Skills
+# Skill Set
+**Proficient**
 - **BI Tools** : Power BI, Report Builder, SSRS
 - **Databases & Programing language** : SQL Server, Snowflake, Shell, PL-SQL, Hive, Spark.
-- **Data Engineering & ETL**: Data Modeling ,Star schema/snow schema, ETL Development.
-- **Tools & Platforms**: ERP, Linux.
+- **Data Engineering & ETL**: Data Modeling ,Star schema/snow schema/constellation schema, ETL Development.
+- **Tools & Platforms**:  Azure DevOps, Linux.
 
 # Featured Project
 
