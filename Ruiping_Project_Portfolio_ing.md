@@ -17,7 +17,7 @@ Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to
 **Tech Stack:** Power BI, Power Apps, Snowflake, DAX, Power Query, Data Model, Deployment Pipelines, M-Parameters  
 **Timeline:** April 2024-04 (Jabil – Global Procurement)
 
-## Project Overview
+**Project Overview**
 
 A global BI + workflow solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs)**.
 
@@ -35,7 +35,7 @@ This solution became part of Jabil’s **global procurement operating model**.
 **Tech Stack:** Python, Docker, Azure Container Apps, Microsoft AIP, AWS S3, Snowflake, SQL, ETL  
 **Timeline:** 2025 (Jabil – Global BI Governance)
 
-## Project Overview
+**Project Overview**
 
 A long-term **Power BI governance and metadata management initiative** designed to improve visibility and compliance across **1,000+ Power BI reports** used globally at Jabil.
 
