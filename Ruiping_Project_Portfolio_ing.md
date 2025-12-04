@@ -29,9 +29,6 @@ Before this project, the lack of a **unified risk-identification process** cause
 
 This solution became part of Jabil’s **global procurement operating model**.
 
-**Skills**
-**Power BI**
-
 ## [Power BI Metadata Governance](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PBI%20Governance.md)
 
 **Role:** Data Engineer / BI Developer  
