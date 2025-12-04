@@ -37,23 +37,18 @@ This solution became part of Jabil’s **global procurement operating model**.
 
 **Project Overview**
 
-A long-term **Power BI governance and metadata management initiative** designed to improve visibility and compliance across **1,000+ Power BI reports** used globally at Jabil.
+A Power BI governance initiative to improve visibility and compliance across **1,000+ reports** globally.
 
-To address the lack of centralized governance, we built an **Azure-hosted metadata ETL pipeline** where:
+We built an **Azure-hosted metadata ETL pipeline** where Python extracts report metadata via **Microsoft AIP**, loads it into **AWS S3**, and feeds **Snowflake models** that power centralized governance dashboards.
 
-- **Python** extracts report metadata through **Microsoft AIP APIs**  
-- The processed data is stored in **AWS S3**  
-- Snowflake models consume the metadata to support **centralized analytics dashboards**
+These dashboards surface:
 
-These dashboards track:
-
-- Report usage trends  
-- Dataset performance  
+- Usage and performance trends  
 - Best-practice violations  
 - Non-compliant workspaces  
 - Developer optimization opportunities  
 
-This platform enables BI leaders to **identify governance gaps**, conduct **root-cause analysis**, and promote a **consistent, scalable reporting environment** across the enterprise.
+This platform helps BI leaders **identify governance gaps**, perform **root-cause analysis**, and maintain a **consistent, scalable reporting environment**.
 
 ## [Manufacture - Arista DPPM Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Arista_DPPM_Report.md) 
 
