@@ -5,7 +5,7 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 
 ---
 
-## 📂 BI Portfolio (Recommended Starting Points)
+## BI Portfolio (Recommended Starting Points)
 
 - [Buyer Execution Metrics – Global PO Lifecycle Model](Buyer-Execution-Metrics)  
   *Reduced early-risk detection issues by 30–40% across 100+ plants.*
@@ -24,7 +24,7 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 
 ---
 
-## 🛠 Technical Expertise
+## Technical Expertise
 
 **Power BI (Modeling, DAX, M-parameters, UX)**  
 **SQL / PL-SQL / Snowflake**  
@@ -34,7 +34,7 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 
 ---
 
-## 🧱 Architecture Overview
+## Architecture Overview
 
 This Wiki includes diagrams and explanations of:  
 - Enterprise Data Models  
@@ -44,7 +44,7 @@ This Wiki includes diagrams and explanations of:
 
 ---
 
-## 📚 Technical Notes
+## Technical Notes
 
 - [Power BI Best Practices](Power-BI-Best-Practices)  
 - [DAX Patterns](DAX-Patterns)  
