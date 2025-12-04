@@ -58,20 +58,10 @@ This platform enables BI leaders to **identify governance gaps**, conduct **root
 ## [Manufacture - Arista DPPM Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Arista_DPPM_Report.md) 
 
 **Role:** Power BI Developer / Data Engineer  
-**Tech Stack:** Power BI, SQL Server, Stored Procedures, ETL, SSRS / Paginated Reports, Data Modeling  
+**Tech Stack:** Power BI, SQL Server, Stored Procedures, SSRS / Paginated Reports
 **Timeline:** (Jabil – Product Traceability Project)
 
----
-
-## Project Overview
-
-**Role:** Power BI Developer / Data Engineer  
-**Tech Stack:** Power BI, SQL Server, Stored Procedures, ETL, SSRS / Paginated Reports  
-**Timeline:** (Jabil – Product Traceability)
-
----
-
-## Project Overview
+**Project Overview**
 
 A vendor-facing **traceability solution** that gave Arista clear visibility into material usage and defect locations across Jabil’s production lines, enabling them to analyze failures and improve supply quality.
 
