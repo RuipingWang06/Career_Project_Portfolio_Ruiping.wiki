@@ -1,78 +1,78 @@
 # About Me
-**BI professional** with 6+ years of experience delivering **enterprise-scale reporting**. Proficient in Power
- BI, SQL, and data modeling, with a proven ability to solve complex problems and design intuitive, user-friendly reports.
-
-[Resume Download](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Ruiping%20Wang%20(Ashleigh)%20%E2%80%93%20BI%20Analyst%20Authorized%20to%20Work%20%20No%20Sponsorship%20Needed.pdf)
+**BI professional** with 6+ years of experience delivering **enterprise-scale BI solutions**. 
+Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to convert 
+**complex business rules** into accurate **SQL logic** and **intuitive reports**.
 
 # Skills
-
-**Proficient**
 - **BI Tools** : Power BI, Report Builder, SSRS
-- **Databases & Programing language** : SQL Server, Snowflake, Shell, PL-SQL, Hive, HDFS.
+- **Databases & Programing language** : SQL Server, Snowflake, Shell, PL-SQL, Hive, Spark.
 - **Data Engineering & ETL**: Data Modeling ,Star schema/snow schema, ETL Development.
 - **Tools & Platforms**: ERP, Linux.
 
-**Familiar**
-- **BI Tools** : Tableau, Quicksight, Power Apps, Power Automate.
-- **Databases & Programing language** : Python, AWS S3.
-- **Data Engineering & ETL**: Data Modeling ,Star schema/snow schema, ETL Development.
-- **Tools & Platforms**: GitHub, Informatica, Power Platform, Azure DevOps , DAX Studio, Tabular Editor.
-
 # Featured Project
 
-## [Operation - Buyer Execution Metric](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Buyer_Execution_Metric.md) 
+## [Supply Chain - Buyer Execution Metrics – Global PO Risk Detection System](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Buyer_Execution_Metric.md) 
 
-Across 100+ Jabil plants, the lack of a **unified approach** to identify **urgent, unexecuted POs** caused **delivery delays**, **unnecessary purchases**, and recurring **multi-million-dollar losses**.
-This solution **improved early-risk detection by 30–40%**, **reduced delays and excess spending**, **standardized workflows globally**, and strengthened **buyer accountability** through a Power App for logging un-execution reasons.
+**Role:** BI Developer   
+**Tech Stack:** Power BI, Power Apps, Snowflake, DAX, Power Query, Data Model, Deployment Pipelines, M-Parameters  
+**Timeline:** April 2024-04 (Jabil – Global Procurement)
 
-**Skills**
-**Power BI, Power APP**
+**Project Overview**
 
-## [Finance - Free Cash Flow](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Free_Cash_Flow.md) 
+A global BI + workflow solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs)**.
 
-The finance team at Jabil did not have a **unified** and **transparent** view of the full **PO-to-AP process**. Without visibility across **PO**, **GR**, **IR**, and **AP**, it was difficult to monitor **execution quality**, which resulted in **inefficient cash usage**, **delayed payments**, and repeated **multi-million-dollar financial losses**.
-With this structure in place, we **improved cash utilization by 5–15%**, **shortened payment cycles by 10–20%**, **enhanced process stability**, and uncovered **major cost-saving opportunities** across the organization.
+Before this project, the lack of a **unified risk-identification process** caused:
 
-**Skills**
-**Power BI**
+- Delivery delays  
+- Unnecessary or duplicate purchases  
+- Recurring **multi-million-dollar losses**
 
-## ["Major" Operation](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Major%20Operation.md) 
+This solution became part of Jabil’s **global procurement operating model**.
 
-This was the largest project in 2022 at the Mingyuan **Shanghai branch** for our client **Poly**. The scope included both an **ERP system upgrade** and **BI report development**.
-The objective was to consolidate critical business metrics from **four ERP systems** (Sales, Cost, Planning, and Master Data) plus manual inputs into a **single, consistent dashboard**. This allowed all **11 regional companies** to use unified **metric definitions** and make faster, **data-driven decisions**.
+## [Power BI Metadata Governance](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PBI%20Governance.md)
 
-**Skills**
-**ETL, Power BI**
+**Role:** Data Engineer / BI Developer  
+**Tech Stack:** Python, Docker, Azure Container Apps, Microsoft AIP, AWS S3, Snowflake, SQL, ETL  
+**Timeline:** 2025 (Jabil – Global BI Governance)
 
-## [Power BI Governance](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PBI%20Governance.md)
+**Project Overview**
 
-This ongoing project aims to enhance visibility and governance across more than **1,000 Power BI reports** at Jabil.  
-We built an **Azure-hosted Docker pipeline** where **Python** extracts metadata via **Microsoft AIP**, loads it into **AWS S3**, and integrates it into **Snowflake models** to support centralized analytics. These dashboards monitor **usage**, **performance**, and **best-practice compliance**, enabling us to identify **non-compliant workspaces**, diagnose **root-cause issues**, and drive **developer optimization**.
+A Power BI governance initiative to improve visibility and compliance across **1,000+ reports** globally.
 
-**Skills**
-**ETL, Python**
+We built an **Azure-hosted metadata ETL pipeline** where Python extracts report metadata via **Microsoft AIP**, loads it into **AWS S3**, and feeds **Snowflake models** that power centralized governance dashboards.
+
+These dashboards surface:
+
+- Usage and performance trends  
+- Best-practice violations  
+- Non-compliant workspaces  
+- Developer optimization opportunities  
+
+This platform helps BI leaders **identify governance gaps**, perform **root-cause analysis**, and maintain a **consistent, scalable reporting environment**.
 
 ## [Manufacture - Arista DPPM Report](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Arista_DPPM_Report.md) 
 
-This project provided Jabil’s vendor **Arista** with clear visibility into **material usage** across the **manufacturing process** and the points where **defects** occurred, enabling more accurate **failure analysis** and stronger **supply strategy** decisions.
+**Role:** Power BI Developer / Data Engineer  
+**Tech Stack:** Power BI, SQL Server, Stored Procedures, SSRS / Paginated Reports
+**Timeline:** (Jabil – Product Traceability Project)
 
-**Skills**
-**Paginated Report, Store Procedure**
+**Project Overview**
 
-## [Manufacture - Work Lot Detail](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/3510%20Work%20Lot%20Detail%20(HU%20Listing%20with%20Sublot%20Sort).md)
-This requirement originated from a **Tableau-to-Power BI migration** initiative where the logistics team needed a report that could be **printed reliably** without the risk of data being altered in exported files.  
-To meet this need, we implemented the solution as a **paginated report**, which supports **direct printing**, avoiding the common Excel-based workflow that can introduce **data integrity issues**.
+A vendor-facing **traceability solution** that gave Arista clear visibility into material usage and defect locations across Jabil’s production lines, enabling them to analyze failures and improve supply quality.
 
-The report had to be built on a shared **semantic model** to keep all business logic **centralized** across multiple summary reports. However, the model included **M parameters** in Power Query functioning like **stored procedures** and there was **no existing guidance** on how to integrate paginated reports with this architecture.  
-I ultimately **designed and solved the technical approach independently**, enabling the report to run correctly without breaking model dependencies.
+Key contributions:
 
-**Skills**
-**Paginated Report**
+- Identified gaps between the BRD and actual data, and clarified the correct business logic  
+- Redesigned the **end-to-end data flow** to support accurate component-to-defect mapping  
+- Developed **stored procedures** to load clean, daily production and defect data  
+- Built an **internal Power BI dashboard** for traceability monitoring  
+- Delivered an **external paginated report** for Arista to support vendor analysis
+
+This solution strengthened vendor collaboration and improved supply chain transparency.
 
 # Contact Me
 * [LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/) 
 * **Phone: 917-385-8193** 
 * **Email: Ruipingwang06@gmail.com** 
 
-
-
+# [Resume Download](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/Ruiping%20Wang%20(Ashleigh)%20%E2%80%93%20BI%20Analyst%20Authorized%20to%20Work%20%20No%20Sponsorship%20Needed.pdf)
