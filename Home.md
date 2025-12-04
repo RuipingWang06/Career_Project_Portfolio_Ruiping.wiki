@@ -1,11 +1,11 @@
-# Welcome to My BI & Data Engineering Portfolio
+# Welcome to Ruiping BI & Data Engineering Portfolio
 
 I'm a BI & Data Engineer with 6+ years of experience delivering enterprise-scale analytics solutions across Power BI, SQL, and Snowflake.  
 This Wiki showcases my key BI projects, technical implementations, and architecture-level thinking.
 
 ---
 
-## BI Portfolio (Recommended Starting Points)
+## BI Portfolio 
 
 - [Buyer Execution Metrics – Global PO Lifecycle Model](Buyer-Execution-Metrics)  
   *Reduced early-risk detection issues by 30–40% across 100+ plants.*
