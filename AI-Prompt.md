@@ -8,7 +8,7 @@ Help me turn this STAR story into a simple, natural, and easy 1-minute spoken an
 
 - **Interview Walk me through your resume prompt**
 
-Help me turn this into a simple, natural 1-minute spoken answer for the interview question: ‘Walk me through your resume.’ Please make it conversational, clear, and focused on my career timeline, key roles, responsibilities, achievements, and the reasons behind each career move. Rewrite it as if I am saying it out loud in an interview
+Help me turn this into a simple, natural 1-minute spoken answer for the interview question: ‘Walk me through your resume.’ Please make it conversational, clear, and focused on my career timeline, key roles, responsibilities, achievements, and the reasons behind each career move. Rewrite it as if I am saying it out loud in an interview.
 
 - **Resume ready prompt**
 
