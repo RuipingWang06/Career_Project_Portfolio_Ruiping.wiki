@@ -4,4 +4,4 @@
 
 - **Interview story ready prompt**
 
-Help me turn this STAR story into a simple, natural, and easy 1-minute spoken answer for an interview. Make it conversational, clear, and focused on the business problem, my thinking process, the technical solution, and measurable results. Here is the full situation, obstacle, actions, results, and insight. Please rewrite it as if I am saying it out loud in an interview
+Help me turn this STAR story into a simple, natural, and easy 1-minute spoken answer for an interview. Make it conversational, clear, and focused on the business problem, my thinking process, the technical solution, and measurable results. Here is the full situation, obstacle, actions, results, and insight. Please rewrite it as if I am saying it out loud in an interview.
