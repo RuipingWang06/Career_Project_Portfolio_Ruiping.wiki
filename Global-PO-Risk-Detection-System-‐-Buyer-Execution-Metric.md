@@ -1,4 +1,20 @@
-# **Buyer Execution Metric**
+# **Supply Chain - Buyer Execution Metrics**
+
+**Role:** BI Developer   
+**Tech Stack:** Power BI, Power Apps, Snowflake, DAX, Power Query, Data Model, Deployment Pipelines, M-Parameters  
+**Timeline:** April 2024-04 (Jabil – Global Procurement)
+
+**Project Overview**
+
+A global BI + workflow solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs)**.
+
+Before this project, the lack of a **unified risk-identification process** caused:
+
+- Delivery delays  
+- Unnecessary or duplicate purchases  
+- Recurring **multi-million-dollar losses**
+
+This solution became part of Jabil’s **global procurement operating model**.
 
 ## **Background & Impact**
 Across 100+ Jabil plants, the lack of a **unified approach** to identify **urgent, unexecuted POs** caused **delivery delays**, **unnecessary purchases**, and recurring **multi-million-dollar losses**.
