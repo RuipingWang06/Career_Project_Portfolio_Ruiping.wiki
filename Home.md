@@ -17,7 +17,7 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 - [Arista DPPM – Store Procedure + Paginated report](Product-Traceability)  
   *End-to-end lineage tracking from RM to downtime incidents.*
 
-- [PBIGOV Migration – Python + AIP + Snowflake](PBIGOV-Migration)  
+- [PBIGOV Migration – Python + AIP + Snowflake ETL Pipeline](PBIGOV-Migration)  
   *Automated Power BI metadata extraction and governance.*
 
 ---
