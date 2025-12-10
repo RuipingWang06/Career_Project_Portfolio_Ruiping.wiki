@@ -1,4 +1,4 @@
-# **Buyer Execution Metric Global PO Risk Detection System**
+# **Buyer Execution Metric**
 
 ## **Background & Impact**
 Across 100+ Jabil plants, the lack of a **unified approach** to identify **urgent, unexecuted POs** caused **delivery delays**, **unnecessary purchases**, and recurring **multi-million-dollar losses**.
