@@ -17,12 +17,6 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 - [PBIGOV Migration – Python + AIP + Snowflake](PBIGOV-Migration)  
   *Automated Power BI metadata extraction and governance.*
 
-- [TM1 Dataset Redevelopment](TM1-Dataset-Migration)  
-  *Rebuilt a complex reporting logic using Version × Type.*
-
-- [Major Operation Dashboard – 347 KPIs](Major-Operation-Project)  
-  *Unified metric definitions across 11 regional companies.*
-
 ---
 
 ## Technical Expertise
