@@ -1,4 +1,4 @@
-# **Supply Chain - Buyer Execution Metrics**
+# **Supply Chain — Buyer Execution Metrics**
 
 **Role:** BI Developer   
 **Tech Stack:** Power BI, Power Apps, Snowflake, DAX, Power Query, Data Model, Deployment Pipelines, M-Parameters  
