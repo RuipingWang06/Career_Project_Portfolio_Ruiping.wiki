@@ -4,8 +4,6 @@ I'm a BI & Data Engineer with 6+ years of experience delivering enterprise-scale
 
 This Wiki showcases my key BI projects, technical implementations, and architecture-level thinking.
 
-
-
 ---
 
 ## BI Portfolio 
