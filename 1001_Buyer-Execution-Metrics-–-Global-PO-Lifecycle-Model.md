@@ -1,20 +1,22 @@
 # **Supply Chain — Buyer Execution Metrics**
 
-## **Project Overview**
+## **1.Project Overview**
 
 A global PO execution workflow solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs) through PO lifecycle for the current week**.
 
-## **Business Problem / Background**
+## **2.Business Problem / Background**
 
 - Before this project, PO execution relied on manual SAP filtering and week-over-week status checks, leading to slow, inconsistent, and error-prone decisions. Delayed execution caused unnecessary purchases across 100+ plants.  
 - The organization lacked a **standardized PO risk-identification framework**, making it difficult to flag urgent items or prioritize execution effectively.  
 - Without an automated BI solution, plants continued to experience **material delivery delays**, **avoidable purchases**, and recurring **multi-million-dollar financial losses**.
 
-## **Role & Responsibility**
+## **3.Role & Responsibility**
 
 - Served as the **Power BI developer**, owning UI/UX and layout design, **DAX**, **data modeling**, and **Power Query** development.  
 - Led **report validation** and resolved critical **technical challenges** throughout the build.  
 - Developed a **Power App** for users to log and track **non-execution reasons**, enabling better workflow visibility and governance.
+
+## **4.Data Sources & Architecture**
 
 ## **Background & Impact**
 Across 100+ Jabil plants, the lack of a **unified approach** to identify **urgent, unexecuted POs** caused **delivery delays**, **unnecessary purchases**, and recurring **multi-million-dollar losses**.
