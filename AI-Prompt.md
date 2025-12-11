@@ -18,6 +18,6 @@ Help me turn this into a simple, natural 1-minute spoken answer for the intervie
 
 Now, act as the hiring manager for this role. You're extremely busy and only have 60 seconds to scan the resume you just helped me write. what are your immediate red flags?
 
-- **Interview story ready prompt**
+- **BI portfolio ready prompt**
 
 Help me turn this sentence into a concise, technical for a BI portfolio. Make it clear, logic , better to return bullet point with measurable result. Here is the sentence I draft. Please rewrite it as the hire manager can understand what I did in 3 second.
