@@ -1,8 +1,10 @@
-# Welcome to Ruiping BI & Data Engineering Portfolio
+# Ruiping BI & Data Engineering Portfolio BE EDITING
 
 I'm a BI & Data Engineer with 6+ years of experience delivering enterprise-scale analytics solutions across Power BI, SQL, SQL Server and Snowflake.  
 
 This Wiki showcases my key BI projects, technical implementations, and architecture-level thinking.
+
+
 
 ---
 
