@@ -1,32 +1,30 @@
 # **Supply Chain — Buyer Execution Metrics**
 
-**Role:** BI Developer   
-**Tech Stack:** Power BI, Power Apps, Snowflake, DAX, Power Query, Data Model, Deployment Pipelines, M-Parameters  
-**Timeline:** April 2024-04 (Jabil – Global Procurement)
+## **Project Overview**
 
-**Project Overview**
+A global PO execution workflow solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs) through PO lifecycle for the current week**.
 
-A global PO execution workflow BI solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs) for the current week**.
+## **Business Problem / Background**
 
-Before this project, the lack of a **unified risk-identification process** caused:
+- Before this project, PO execution relied on manual SAP filtering and week-over-week status checks, leading to slow, inconsistent, and error-prone decisions. Delayed execution caused unnecessary purchases across 100+ plants.  
+- The organization lacked a **standardized PO risk-identification framework**, making it difficult to flag urgent items or prioritize execution effectively.  
+- Without an automated BI solution, plants continued to experience **material delivery delays**, **avoidable purchases**, and recurring **multi-million-dollar financial losses**.
 
-- Material Delivery delays  
-- Unnecessary purchases  
-- Recurring **multi-million-dollar losses**
+## **Role & Responsibility**
 
-This solution became part of Jabil’s **global procurement operating model**.
+- Served as the **Power BI developer**, owning UI/UX and layout design, **DAX**, **data modeling**, and **Power Query** development.  
+- Led **report validation** and resolved critical **technical challenges** throughout the build.  
+- Developed a **Power App** for users to log and track **non-execution reasons**, enabling better workflow visibility and governance.
 
 ## **Background & Impact**
 Across 100+ Jabil plants, the lack of a **unified approach** to identify **urgent, unexecuted POs** caused **delivery delays**, **unnecessary purchases**, and recurring **multi-million-dollar losses**.
 
 To address this, we built a **global PO lifecycle model** that integrates **PRs**, **Push-outs**, **Pull-ins**, **Cancellations**, **E&O**, and **Past-Due POs**. We also introduced a **bucketization logic** based on **MRP Delivery Date** and **lead time** to identify urgency, and defined clear **PO status stages** to provide **end-to-end visibility** across the entire process.
 
-This solution **improved early-risk detection by 30–40%**, **reduced delays and excess spending**, **standardized workflows globally**, and strengthened **buyer accountability** through a Power App for logging un-execution reasons.
+This solution became part of Jabil’s **global procurement operating model**, **improved early-risk detection by 30–40%**, **reduced delays and excess spending**, **standardized workflows globally**, and strengthened **buyer accountability** through a Power App for logging un-execution reasons.
 
 ## **Tasks**
-I served as the **Power BI developer** for this report, responsible for **UI/UX and layout design**, **DAX**, **data modeling**, and **Power Query** development.  
 
-I also led **report validation**, resolved key **technical challenges**, and built a **Power App** that allows users to log the **reasons for non-execution**.
 
 ## **Challenge**
 One key challenge was implementing a **clickable KPI card**, which I solved by researching and applying new Power BI features. This made the report much more **user-friendly**, allowing users to filter with a **single click** instead of relying on right-pane filters. I also created the necessary **DAX measures** to display the **selected KPI**, making it easier for users to understand what they are viewing.
