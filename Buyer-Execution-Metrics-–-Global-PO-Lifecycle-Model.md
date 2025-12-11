@@ -6,12 +6,12 @@
 
 **Project Overview**
 
-A global BI + workflow solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs)**.
+A global BI + workflow solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs) for the current week**.
 
 Before this project, the lack of a **unified risk-identification process** caused:
 
-- Delivery delays  
-- Unnecessary or duplicate purchases  
+- Material Delivery delays  
+- Unnecessary purchases  
 - Recurring **multi-million-dollar losses**
 
 This solution became part of Jabil’s **global procurement operating model**.
