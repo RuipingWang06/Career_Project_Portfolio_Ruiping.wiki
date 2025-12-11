@@ -4,7 +4,7 @@
 
 A global PO execution workflow solution built for **100+ Jabil plants** to identify and manage **urgent, unexecuted purchase orders (POs) through PO lifecycle for the current week**.
 
-## **2.Business Problem / Background**
+## **2.Business Problem**
 
 - Before this project, PO execution relied on manual SAP filtering and week-over-week status checks, leading to slow, inconsistent, and error-prone decisions. Delayed execution caused unnecessary purchases across 100+ plants.  
 - The organization lacked a **standardized PO risk-identification framework**, making it difficult to flag urgent items or prioritize execution effectively.  
@@ -18,17 +18,21 @@ A global PO execution workflow solution built for **100+ Jabil plants** to ident
 
 ## **4.Data Sources & Architecture**
 
-## **Background & Impact**
-Across 100+ Jabil plants, the lack of a **unified approach** to identify **urgent, unexecuted POs** caused **delivery delays**, **unnecessary purchases**, and recurring **multi-million-dollar losses**.
-
+## **5.Technical Solution**
 To address this, we built a **global PO lifecycle model** that integrates **PRs**, **Push-outs**, **Pull-ins**, **Cancellations**, **E&O**, and **Past-Due POs**. We also introduced a **bucketization logic** based on **MRP Delivery Date** and **lead time** to identify urgency, and defined clear **PO status stages** to provide **end-to-end visibility** across the entire process.
+
+## **6.Challenges & How You Solved Them**
+
+One key challenge was implementing a **clickable KPI card**, which I solved by researching and applying new Power BI features. This made the report much more **user-friendly**, allowing users to filter with a **single click** instead of relying on right-pane filters. I also created the necessary **DAX measures** to display the **selected KPI**, making it easier for users to understand what they are viewing.
+
+## **7.Final Deliverables**
+
+## **8.Business Impact** 
 
 This solution became part of Jabil’s **global procurement operating model**, **improved early-risk detection by 30–40%**, **reduced delays and excess spending**, **standardized workflows globally**, and strengthened **buyer accountability** through a Power App for logging un-execution reasons.
 
-## **Challenge**
-One key challenge was implementing a **clickable KPI card**, which I solved by researching and applying new Power BI features. This made the report much more **user-friendly**, allowing users to filter with a **single click** instead of relying on right-pane filters. I also created the necessary **DAX measures** to display the **selected KPI**, making it easier for users to understand what they are viewing.
+## **9. Key Takeaways** 
 
-## **Lesson Learned**
 This project taught me the importance of combining **strong governance**, **user-centric design**, and **cross-system integration**. I learned the value of building a **standardized Power BI workflow** using **embedded data sources**, **data-limit parameters**, and **workspace pipelines** to accelerate development, improve **version control**, and avoid errors across **DEV**, **STG**, and **PRD**.
 
 I also learned the importance of viewing the report from the **user’s perspective** and anticipating what information will help them understand it better. Beyond what users explicitly request, focusing on **usability details**,such as **data periods**, **refresh dates**, **row counts**, **clickable KPI cards**, and **built-in user guides**,can greatly improve clarity and increase **user adoption**.
