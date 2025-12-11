@@ -9,7 +9,7 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 ## BI Portfolio 
 
 - [Buyer Execution Metrics – Power BI Design](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/wiki/Buyer-Execution-Metrics-%E2%80%93-Global-PO-Lifecycle-Model)  
-  *Reduced early-risk detection issues by 30–40% across 100+ plants.*
+  *Accelerated PO execution tracking by 30–40% across 100+ plants.*
 
 - [Product Traceability – Serial-Level 4B+ Rows Data](Product-Traceability)  
   *End-to-end lineage tracking from RM to downtime incidents.*
