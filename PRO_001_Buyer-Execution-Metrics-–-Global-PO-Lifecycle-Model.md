@@ -54,7 +54,9 @@ Indicates cancellation requests that remain **unexecuted** or **pending buyer ac
 
 ## **6.Challenges & How You Solved Them**
 
-One key challenge was implementing a **clickable KPI card**, which I solved by researching and applying new Power BI features. This made the report much more **user-friendly**, allowing users to filter with a **single click** instead of relying on right-pane filters. I also created the necessary **DAX measures** to display the **selected KPI**, making it easier for users to understand what they are viewing.
+- Implemented a **clickable KPI card** by leveraging newly released Power BI features, replacing the need for right-pane filters.  
+- Enhanced usability by enabling **single-click KPI filtering**, significantly improving report navigation and user experience.  
+- Developed supporting **DAX measures** to dynamically display the **selected KPI**, ensuring clarity and reducing user confusion.
 
 ## **7.Final Deliverables**
 
@@ -64,18 +66,20 @@ One key challenge was implementing a **clickable KPI card**, which I solved by r
 
 ## **8.Business Impact** 
 
-This solution became part of Jabil’s **global procurement operating model**, **improved early-risk detection by 30–40%**, **reduced delays and excess spending**, **standardized workflows globally**, and strengthened **buyer accountability** through a Power App for logging un-execution reasons.
+- Adopted into Jabil’s **global procurement operating model**, standardizing PO execution workflows across all sites.  
+- **Improved early-risk detection by 30–40%**, reducing delays and preventing excess spending.  
+- Enhanced **buyer accountability** by integrating a Power App to capture and track un-execution reasons.
 
 ## **9. Key Takeaways** 
 
-This project taught me the importance of combining **strong governance**, **user-centric design**, and **cross-system integration**. I learned the value of building a **standardized Power BI workflow** using **embedded data sources**, **data-limit parameters**, and **workspace pipelines** to accelerate development, improve **version control**, and avoid errors across **DEV**, **STG**, and **PRD**.
-
-I also learned the importance of viewing the report from the **user’s perspective** and anticipating what information will help them understand it better. Beyond what users explicitly request, focusing on **usability details**,such as **data periods**, **refresh dates**, **row counts**, **clickable KPI cards**, and **built-in user guides**,can greatly improve clarity and increase **user adoption**.
-
-Finally, integrating **Power Apps** to capture **un-execution reasons** and displaying them across report pages made the **PO execution lifecycle** far more **transparent** and **efficient**.
+- Learned the importance of combining **data governance**, **user-centric design**, and **cross-system integration** to deliver scalable BI solutions.  
+- Established a **standardized Power BI development workflow** using embedded data sources, data-limit parameters, and workspace pipelines, improving version control and reducing errors across **DEV → STG → PRD** environments.  
+- Improved usability by designing from the **user’s perspective**, incorporating practical details—data periods, refresh dates, row counts, clickable KPI cards, and built-in user guides—to increase clarity and **user adoption**.  
+- Integrated **Power Apps** to capture un-execution reasons and visualized them across report pages, making the **PO execution lifecycle** significantly more **transparent** and **efficient**.
 
 ## **10. Room for Improvement**
-The report includes **six 13-week summary tables** and **six current-week detail tables**, along with several **bridge tables** to connect them. Because this creates a **complex data model**, it is more efficient to use the **TREATAS** **DAX** function to link the tables rather than building complicated **model relationships**.
+- The report contains **six 13-week summary tables** and **six current-week detail tables**, supported by several bridge tables, resulting in a highly **complex data model**.  
+- To optimize performance and simplify the model, I used the **TREATAS** DAX function to virtually relate tables, avoiding unnecessary or overly complex physical relationships.
 
 
 
