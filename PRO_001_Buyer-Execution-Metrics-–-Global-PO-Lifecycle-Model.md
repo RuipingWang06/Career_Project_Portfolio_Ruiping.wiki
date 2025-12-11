@@ -46,7 +46,11 @@ AND none of the other result conditions (Received, Partial Received, Cancelled, 
 Indicates cancellation requests that remain **unexecuted** or **pending buyer action**.
 
 ## **5.Technical Solution**
-To address this, we built a **global PO lifecycle model** that integrates **PRs**, **Push-outs**, **Pull-ins**, **Cancellations**, **E&O**, and **Past-Due POs**. We also introduced a **bucketization logic** based on **MRP Delivery Date** and **lead time** to identify urgency, and defined clear **PO status stages** to provide **end-to-end visibility** across the entire process.
+
+- Built a **global PO lifecycle model** integrating PRs, Push-outs, Pull-ins, Cancellations, E&O, and Past-Due POs into a single governed structure.  
+- Implemented **bucketization logic** using MRP Delivery Date and lead time to automatically classify urgency levels.  
+- Defined standardized **PO status stages**, enabling clear **end-to-end visibility** across the entire execution process.
+
 
 ## **6.Challenges & How You Solved Them**
 
