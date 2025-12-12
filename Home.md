@@ -44,6 +44,7 @@ This Wiki includes diagrams and explanations of:
 
 ## Technical Notes
 
+- [Power BI Tips](https://app.powerbi.cn/view?r=eyJrIjoiMDRjZTFlZWYtOGMxMy00YmYzLWJiOTktOGIzOWJlNDE4MTIxIiwidCI6IjNhN2Y1MzA4LTU0MDctNDU2Zi1iY2VkLTRlODI0NzJlMWIzZCJ9)
 - [Power BI Best Practices](Power-BI-Best-Practices)  
 - [DAX Patterns](DAX-Patterns)  
 - [SQL Validation SOP](SQL-Validation-SOP)  
