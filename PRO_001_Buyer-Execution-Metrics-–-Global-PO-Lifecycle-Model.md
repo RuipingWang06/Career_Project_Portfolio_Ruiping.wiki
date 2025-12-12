@@ -35,15 +35,13 @@ A global PO execution workflow solution built for **100+ Jabil plants** to ident
 
 ## **6.Challenges & How You Solved Them**
 
-- **Challenges**: Users had to rely on the right-hand filter pane to manually apply filters in order to view corresponding detail data, which was inefficient and not intuitive.
+- **1. Challenge**: Users had to rely on the right-hand filter pane to manually apply filters in order to view corresponding detail data, which was inefficient and not intuitive.
 
-- **Solution** Leveraged **new Power BI features** to build **clickable KPI cards**, allowing single-click navigation to detailed views and eliminating dependence on right-pane filters.
+- **1. Solution** Leveraged **new Power BI features** to build **clickable KPI cards**, allowing single-click navigation to detailed views and eliminating dependence on right-pane filters.
 
-- **Challenge**: KPIs and detail tables could not fit on a single screen, causing user confusion about the context of the detailed data.
+- **2. Challenge**: KPIs and detail tables could not fit on a single screen, causing user confusion about the context of the detailed data.
 
-- **Solution**: Implemented a dynamic measure to display the selected KPI name in the detail table title, improving clarity and usability.
-
-
+- **2.  Solution**: Implemented a dynamic measure to display the selected KPI name in the detail table title, improving clarity and usability.
 
 ## **7.Final Deliverables**
 
