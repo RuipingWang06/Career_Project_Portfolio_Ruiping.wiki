@@ -112,7 +112,7 @@ SAP data is extracted via Talend to S3, auto-ingested into Snowflake using Snowp
   - Consistent metric definitions
   - Actionable insights for users
 
-### 11. Report Subject Divide
+### 10. Report Subject Divide
 - **Purchase Request (PR)** is the first step before creating a Purchase Order — it shows what materials or services are being requested but not yet ordered.
 - **Past Due** means the PO should have been delivered already, but it’s still not received or closed.
 - **Pushout PO** are orders that have been delayed to a later delivery date, usually to balance inventory or adjust to lower demand.
