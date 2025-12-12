@@ -8,7 +8,7 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 
 ## Project Portfolio 
 
-- [Buyer Execution Metrics – Power BI Design](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/wiki/Buyer-Execution-Metrics-%E2%80%93-Global-PO-Lifecycle-Model)  
+- [Buyer Execution Metrics – Power BI Design](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/wiki/PRO_001_Buyer-Execution-Metrics-%E2%80%93-Global-PO-Lifecycle-Model)  
   *Accelerated PO execution tracking by 30–40%, cutting millions in avoidable costs across 100+ global plants.*
 
 - [PBIGOV Migration – Python + AIP + Snowflake ETL Pipeline](PBIGOV-Migration)  
