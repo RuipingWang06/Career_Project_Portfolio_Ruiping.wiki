@@ -120,25 +120,6 @@ SAP data is extracted via Talend to S3, auto-ingested into Snowflake using Snowp
 - **Pull-in PO** are orders where buyers ask suppliers to deliver earlier than the original schedule.
 - **E&O Reason Code** shows why certain materials became excess or obsolete, helping to identify and prevent waste.
 
-### 12. KPI Definition Sample
-**Week 1 Priority / bucket**
-- **Definition:**  
-Displayed together on the dashboard card but split in tables and trends.
-MRP Delivery Date between (Current Date + Cancel LT)
-and (Current Date + Cancel LT + 8 days)
-- **Executable Cancel No Demand**  
-Exception Message = 20
-- **Purpose:**  
-Identifies short-term or immediate cancellation actions that should be prioritized by buyers.
-
-**Un-Executed / Result**
-- **Definition:**  
-Cancel actions still pending at the end of the week (**Sunday**), where:  
-Exception Message = 20 or 21
-AND none of the other result conditions (Received, Partial Received, Cancelled, Cancel Not Allowed, Not Needed) are met
-- **Purpose:**  
-Indicates cancellation requests that remain **unexecuted** or **pending buyer action**.
-
 ## **5.Technical Solution**
 
 - Built a **global PO lifecycle model** integrating PRs, Push-outs, Pull-ins, Cancellations, E&O, and Past-Due POs into a single governed structure.  
