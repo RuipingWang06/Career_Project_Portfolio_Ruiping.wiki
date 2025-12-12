@@ -29,7 +29,7 @@ A global PO execution workflow solution built for **100+ Jabil plants** to ident
 - Implemented **bucketization logic** using MRP Delivery Date and lead time to automatically classify **urgency** levels.  
 - Defined standardized **PO status stages**, enabling clear **end-to-end visibility** across the entire execution process.
 - Created a 13-week historical trend chart and a Pareto chart to give **managers clear visibility** into buyer execution performance.
-- Built a PO item–level detail table to help users quickly **identify urgent purchase orders** and execute in the SAP system.
+- Built a PO item–level detail table to help users quickly **identify urgent purchase orders** and enable execution in the SAP system.
 - Integrated a Power App into the report to capture user-input **reasons for unexecuted items** and enable actionable follow-ups.
 
 
