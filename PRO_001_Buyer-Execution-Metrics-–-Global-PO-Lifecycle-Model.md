@@ -18,7 +18,14 @@ A global PO execution workflow solution built for **100+ Jabil plants** to ident
 
 ## **4.Data Sources & Architecture**
 
-### **PO lifecycle**
+### **Data Sources**
+
+SAP -> Talend load data to S3 -> Snow Pipe create temp table in snowflake landing layer -> Flat Load data to conformed layer -> Transform data with logic extract data to SAP schema -> Create "13 history weeks Summary views" for  and "current week" detail views for Power BI report use
+
+Power query (SQL) Consume data -> data model -> Report visualization
+
+### **Report Subject Divide**
+- **PO lifecycle**
 - **Purchase Request (PR)** is the first step before creating a Purchase Order — it shows what materials or services are being requested but not yet ordered.
 - **Past Due** means the PO should have been delivered already, but it’s still not received or closed.
 - **Pushout PO** are orders that have been delayed to a later delivery date, usually to balance inventory or adjust to lower demand.
