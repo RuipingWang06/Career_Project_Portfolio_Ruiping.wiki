@@ -18,8 +18,6 @@ A global PO execution workflow solution built for **100+ Jabil plants** to ident
 
 ## **4.Data Sources & Architecture**
 
-**Architecture Description**
-
 SAP data is extracted via Talend to S3, auto-ingested into Snowflake using Snowpipe, standardized in a conformed layer, transformed in an analytics schema, and exposed through optimized summary and detail views for Power BI reporting.
 
 
