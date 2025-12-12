@@ -24,11 +24,11 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 
 ## Technical Expertise
 
-**Power BI (Modeling, DAX, M-parameters, UX)**  
-**SQL / PL-SQL / Snowflake**  
-**Python ETL (AIP metadata → S3 → Snowflake)**  
-**SSRS / Paginated Reports**  
-**Data Modeling & Governance**  
+- **Power BI (Modeling, DAX, M-parameters, UX)**  
+- **SQL / PL-SQL / Snowflake**  
+- **Python ETL (AIP metadata → S3 → Snowflake)**  
+- **SSRS / Paginated Reports**  
+- **Data Modeling & Governance**  
 
 ---
 
