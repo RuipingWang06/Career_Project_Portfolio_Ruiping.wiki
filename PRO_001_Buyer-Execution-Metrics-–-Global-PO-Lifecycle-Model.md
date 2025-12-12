@@ -33,7 +33,7 @@ A global PO execution workflow solution built for **100+ Jabil plants** to ident
 - Integrated a Power App into the report to capture user-input **reasons for unexecuted items** and enable actionable follow-ups.
 
 🔗[Power Query & Data Model & Dax detail]
-https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PRO_001_Buyer%20Execution%20Metrics_Technical%20Solution.md
+(https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PRO_001_Buyer%20Execution%20Metrics_Technical%20Solution.md)
 
 ## **6.Challenges & How You Solved Them**
 
