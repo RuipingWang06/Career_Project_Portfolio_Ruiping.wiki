@@ -62,11 +62,11 @@ Key business terms used throughout the report include:
 - **Canceled PO:** Orders that are no longer required and have been officially canceled prior to delivery.
 - **E&O Reason Code:** Codes explaining why materials became excess or obsolete, helping identify root causes and prevent future waste.
 
+🔗[KPI Definition](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PRO_001_Buyer%20Execution%20Metrics_Data_Report%20Scope%20%26%20Key%20Concepts.md)
+
+
 ## **8.Final Deliverables**
 
-<img width="1326" height="1071" alt="Cancel-showcase" src="https://github.com/user-attachments/assets/a714248e-692c-4585-b2bc-299f4d7d0f4c" />
-<img width="1326" height="1071" alt="PushOut-showcase" src="https://github.com/user-attachments/assets/01b1f3eb-a44e-4c5c-bc67-0e284a5e65ed" />
-<img width="1326" height="1071" alt="E O-showcase" src="https://github.com/user-attachments/assets/b8a07f57-3f0a-4355-99f1-2c43f765e4ef" />
 
 ## **9.Business Impact** 
 
