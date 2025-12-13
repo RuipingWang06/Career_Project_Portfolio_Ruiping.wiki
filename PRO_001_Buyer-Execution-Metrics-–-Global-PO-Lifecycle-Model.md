@@ -46,6 +46,15 @@ A global PO execution workflow solution built for **100+ Jabil plants** to ident
 
 ## **7.Report Scope & Key Concepts**
 
+This report analyzes the end-to-end purchase order (PO) lifecycle.
+Key business terms used throughout the report include:
+
+- **Purchase Request (PR):** The initial request for materials or services before a purchase order is created.
+- **Past Due PO:** Orders that should have been delivered based on the committed delivery date but remain open or unreceived.
+- **Push-out PO:** Orders with delivery dates postponed to a later date, typically to balance inventory levels or respond to reduced demand.
+- **Pull-in PO:** Orders where buyers request suppliers to deliver earlier than originally scheduled.
+- **Canceled PO:** Orders that are no longer required and have been officially canceled prior to delivery.
+- **E&O Reason Code:** Codes explaining why materials became excess or obsolete, helping identify root causes and prevent future waste.
 
 ## **8.Final Deliverables**
 
