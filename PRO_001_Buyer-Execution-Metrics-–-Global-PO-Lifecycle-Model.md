@@ -70,8 +70,8 @@ Key business terms used throughout the report include:
 
 ## **9.Business Impact** 
 
-- Adopted into Jabil’s **global procurement operating model**, standardizing PO execution workflows across all sites.  
-- **Improved early-risk detection by 30–40%**, reducing delays and preventing multi-milon excess and unnecessary spending.  
+- Adopted into Jabil’s **global procurement operating model**, standardizing PO execution workflows across 100+ sites.  
+- **Improved early-risk detection by 30–40%**, reducing delays and preventing multi-million excess and unnecessary spending.  
 
 
 ## **10. Key Takeaways** 
