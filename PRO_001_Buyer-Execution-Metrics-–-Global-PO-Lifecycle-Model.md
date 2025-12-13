@@ -76,10 +76,11 @@ Key business terms used throughout the report include:
 
 ## **10. Key Takeaways** 
 
-- Learned the importance of combining **data governance**, **user-centric design**, and **cross-system integration** to deliver scalable BI solutions.  
-- Established a **standardized Power BI development workflow** using embedded data sources, data-limit parameters, and workspace pipelines, improving version control and reducing errors across **DEV → STG → PRD** environments.  
-- Improved usability by designing from the **user’s perspective**, incorporating practical details—data periods, refresh dates, row counts, clickable KPI cards, and built-in user guides—to increase clarity and **user adoption**.  
-- Integrated **Power Apps** to capture un-execution reasons and visualized them across report pages, making the **PO execution lifecycle** significantly more **transparent** and **efficient**.
+- **Standardized Power BI delivery pipeline** using **M parameters** and **DEV → STG → PRD deployment pipelines**, ensuring **consistent environments**, **controlled releases**, and **reliable version management**.
+
+- Designed reports with a **user-first execution mindset** by embedding **data period context, refresh dates, row counts, clickable KPI navigation, and in-report guidance**, significantly improving **clarity and user adoption**.
+
+- Leveraged **Power Apps** to capture **unexecuted PO reasons**, enabling a **closed-loop PO execution workflow** and increasing **process transparency and operational efficiency**.
 
 ## **11. Room for Improvement**
 - The report contains **six 13-week summary tables** and **six current-week detail tables**, supported by several bridge tables, resulting in a highly **complex data model**.  
