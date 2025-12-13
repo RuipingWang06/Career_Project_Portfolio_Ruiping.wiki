@@ -38,16 +38,16 @@ Designed and implemented a **global, governed PO lifecycle analytics solution** 
 
 ## **6.Challenges & Solution**
 
-**Challenge 1:**  
+**1.Challenge:**  
 - Users had to rely on the right-hand filter pane to manually apply filters in order to view corresponding detail data, resulting in a workflow that was inefficient and unintuitive.
 
-**Solution 1:**  
+**1.Solution:**  
 - Leveraged newly released **Power BI interactive features** to build **clickable KPI cards**, enabling single-click navigation to relevant detail views and eliminating reliance on right-pane filters.
 
-**Challenge 2:**  
+**2.Challenge:**  
 - KPIs and detailed tables could not be displayed on a single screen, causing confusion about which KPI the detailed data was associated with.
 
-**Solution 2:**  
+**2.Solution:**  
 - Implemented a **dynamic DAX measure** to display the currently selected KPI name in the detail table title, ensuring clear context and significantly improving usability.
 
 ## **7.Report Scope & Key Concepts**
