@@ -66,7 +66,7 @@ Key business terms used throughout the report include:
 
 
 ## **8.Final Deliverables**
-
+🔗[Report Overview (Screenshots)](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PRO_001_Buyer%20Execution%20Metrics_Final%20Deliverables.md)
 
 ## **9.Business Impact** 
 
