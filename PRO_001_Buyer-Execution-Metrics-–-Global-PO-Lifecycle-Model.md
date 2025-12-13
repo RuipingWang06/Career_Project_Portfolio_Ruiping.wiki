@@ -44,26 +44,29 @@ A global PO execution workflow solution built for **100+ Jabil plants** to ident
 
 - **2.  Solution**: Implemented a dynamic measure to display the selected KPI name in the detail table title, improving clarity and usability.
 
-## **7.Final Deliverables**
+## **7.Report Scope & Key Concepts**
+
+
+## **8.Final Deliverables**
 
 <img width="1326" height="1071" alt="Cancel-showcase" src="https://github.com/user-attachments/assets/a714248e-692c-4585-b2bc-299f4d7d0f4c" />
 <img width="1326" height="1071" alt="PushOut-showcase" src="https://github.com/user-attachments/assets/01b1f3eb-a44e-4c5c-bc67-0e284a5e65ed" />
 <img width="1326" height="1071" alt="E O-showcase" src="https://github.com/user-attachments/assets/b8a07f57-3f0a-4355-99f1-2c43f765e4ef" />
 
-## **8.Business Impact** 
+## **9.Business Impact** 
 
 - Adopted into Jabil’s **global procurement operating model**, standardizing PO execution workflows across all sites.  
 - **Improved early-risk detection by 30–40%**, reducing delays and preventing excess spending.  
 - Enhanced **buyer accountability** by integrating a Power App to capture and track un-execution reasons.
 
-## **9. Key Takeaways** 
+## **10. Key Takeaways** 
 
 - Learned the importance of combining **data governance**, **user-centric design**, and **cross-system integration** to deliver scalable BI solutions.  
 - Established a **standardized Power BI development workflow** using embedded data sources, data-limit parameters, and workspace pipelines, improving version control and reducing errors across **DEV → STG → PRD** environments.  
 - Improved usability by designing from the **user’s perspective**, incorporating practical details—data periods, refresh dates, row counts, clickable KPI cards, and built-in user guides—to increase clarity and **user adoption**.  
 - Integrated **Power Apps** to capture un-execution reasons and visualized them across report pages, making the **PO execution lifecycle** significantly more **transparent** and **efficient**.
 
-## **10. Room for Improvement**
+## **11. Room for Improvement**
 - The report contains **six 13-week summary tables** and **six current-week detail tables**, supported by several bridge tables, resulting in a highly **complex data model**.  
 - To optimize performance and simplify the model, I used the **TREATAS** DAX function to virtually relate tables, avoiding unnecessary or overly complex physical relationships.
 
