@@ -25,12 +25,14 @@ A global PO execution workflow solution built for **100+ Jabil plants** to ident
 
 ## **5.Technical Solution**
 
-- Built a **global PO lifecycle model** integrating PRs, Push-outs, Pull-ins, Cancellations, E&O, and Past-Due POs into a single governed structure.  
-- Implemented **bucketization logic** using MRP Delivery Date and lead time to automatically classify **urgency** levels.  
-- Defined standardized **PO status stages**, enabling clear **end-to-end visibility** across the entire execution process.
-- Created a 13-week historical trend chart and a Pareto chart to give **managers clear visibility** into buyer execution performance.
-- Built a PO item–level detail table linked to KPIs, enabling users to **quickly identify urgent purchase orders and execute them accurately** in SAP.
-- Integrated a Power App into the report to capture user-input **reasons for unexecuted items** and enable actionable follow-ups.
+Designed and implemented a **global, governed PO lifecycle analytics solution** that provides end-to-end visibility across procurement execution.
+
+- Built a **unified PO lifecycle data model** integrating PRs, push-outs, pull-ins, cancellations, E&O, and past-due POs into a single source of truth.
+- Implemented **bucketization logic** based on MRP delivery dates and lead times to automatically classify PO urgency levels.
+- Defined **standardized PO execution stages**, enabling consistent tracking and comparison across sites and buyers.
+- Developed **13-week historical trend** and **Pareto analyses** to help managers quickly identify execution gaps and priority drivers.
+- Created **PO item–level detail views linked to KPIs**, allowing users to drill from high-level metrics directly to actionable SAP execution.
+- Integrated a **Power App workflow** to capture user-input reasons for unexecuted POs, enabling accountability and closed-loop follow-ups.
 
 🔗[Power Query & Data Model & Dax](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PRO_001_Buyer%20Execution%20Metrics_Technical%20Solution.md)
 
