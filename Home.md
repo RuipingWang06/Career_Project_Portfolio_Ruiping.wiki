@@ -4,8 +4,6 @@ I'm a BI & Data Engineer with 6+ years of experience delivering enterprise-scale
 
 This Wiki showcases my key BI projects, technical implementations, and architecture-level thinking.
 
----
-
 ## Project Portfolio 
 
 - [Buyer Execution Metrics – Power BI Design](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/wiki/PRO_001_Buyer-Execution-Metrics-%E2%80%93-Global-PO-Lifecycle-Model)  
@@ -20,8 +18,6 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 - [Arista DPPM – Store Procedure + Paginated report](Product-Traceability)  
   *End-to-end lineage tracking from RM to downtime incidents.*
 
----
-
 ## Technical Expertise
 
 - **Power BI (Modeling, DAX, M-parameters, UX)**  
@@ -29,18 +25,6 @@ This Wiki showcases my key BI projects, technical implementations, and architect
 - **Python ETL (AIP metadata → S3 → Snowflake)**  
 - **SSRS / Paginated Reports**  
 - **Data Modeling & Governance**  
-
----
-
-## Architecture Overview
-
-This Wiki includes diagrams and explanations of:  
-- Enterprise Data Models  
-- ETL & Metadata Pipelines  
-- Multi-source BI Frameworks  
-- Power BI Semantic Models
-
----
 
 ## Technical Notes
 
@@ -51,6 +35,3 @@ This Wiki includes diagrams and explanations of:
 - [Snowflake Modeling Notes](Snowflake-Modeling)  
 - [Python Metadata Pipeline](Python-ETL)
 
----
-
-If you're a recruiter or hiring manager, the top recommended project to review is **Buyer Execution Metrics**.
