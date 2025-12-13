@@ -36,7 +36,7 @@ Designed and implemented a **global, governed PO lifecycle analytics solution** 
 
 🔗[Power Query & Data Model & Dax](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PRO_001_Buyer%20Execution%20Metrics_Technical%20Solution.md)
 
-## **6.Challenges & How You Solved Them**
+## **6.Challenges & Solution**
 
 **Challenge 1:**  
 Users had to rely on the right-hand filter pane to manually apply filters in order to view corresponding detail data, resulting in a workflow that was inefficient and unintuitive.
