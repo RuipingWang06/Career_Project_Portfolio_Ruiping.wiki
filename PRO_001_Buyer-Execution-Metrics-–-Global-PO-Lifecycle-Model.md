@@ -31,7 +31,7 @@ Designed and implemented a **global, governed PO lifecycle analytics solution** 
 - Implemented **bucketization logic** based on MRP delivery dates and lead times to automatically classify PO urgency levels.
 - Defined **standardized PO execution stages**, enabling consistent tracking and comparison across sites and buyers.
 - Developed **13-week historical trend** and **Pareto analyses** to help managers quickly identify execution gaps and priority drivers.
-- Created **PO item–level detail views linked to KPIs**, allowing users to drill from high-level metrics directly to actionable SAP execution.
+- Created **PO item–level detail table linked to KPIs**, allowing users to drill from high-level metrics directly to actionable SAP execution.
 - Integrated a **Power App workflow** to capture user-input reasons for unexecuted POs, enabling accountability and closed-loop follow-ups.
 
 🔗[Power Query & Data Model & Dax](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/PRO_001_Buyer%20Execution%20Metrics_Technical%20Solution.md)
