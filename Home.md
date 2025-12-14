@@ -23,10 +23,11 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 - **Power BI (Modeling, DAX, M-parameters, UX)**  
 - **SQL / PL-SQL / Snowflake**  
 - **SSRS / Paginated Reports**  
-- **Data Modeling & Governance** 
+- **Data Modeling** 
 
 ## Technical Familiar
-- **Python ETL (AIP metadata → S3 → Snowflake)**   
+- **Python ETL (AIP metadata → S3 → Snowflake)**  
+- ** Data Governance**
 
 ## Technical Notes
 
