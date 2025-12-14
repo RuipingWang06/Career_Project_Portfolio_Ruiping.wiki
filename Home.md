@@ -16,7 +16,7 @@ Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to
   *Implemented product genealogy tracking from serial number to material lot, enabling failure analysis, quality investigations, and manufacturing process analysis across 10 plants.*
 
 - [Supplier & Material Quality Performance Analytics (DPPM) – Store Procedure + Paginated report](Product-Traceability)  
-  *Tracked DPPM at plant, supplier, and material levels to identify quality risks and support root-cause analysis.*
+  *Tracked DPPM at supplier, and material levels to identify quality risks and support root-cause analysis.*
 
 ## Technical Expertise
 
