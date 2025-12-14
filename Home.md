@@ -27,7 +27,7 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 
 ## Technical Familiar
 - **Python ETL (AIP metadata → S3 → Snowflake)**  
-- ** Data Governance**
+- **Data Governance**
 
 ## Technical Notes
 
