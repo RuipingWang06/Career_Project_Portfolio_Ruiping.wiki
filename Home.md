@@ -1,7 +1,7 @@
 # Ruiping BI & Data Engineering Portfolio
 
 **BI professional** with 6+ years of experience delivering **enterprise-scale BI solutions**. 
-Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to convert 
+Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeling**, with a strong ability to convert 
 **complex business rules** into accurate **SQL logic** and **intuitive reports**.
 
 ## Project Portfolio 
