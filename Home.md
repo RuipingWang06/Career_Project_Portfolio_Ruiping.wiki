@@ -16,7 +16,7 @@ Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to
   *Implemented product genealogy tracking from serial number to material lot, enabling failure analysis, quality investigations, and manufacturing process analysis across 10 plants.*
 
 - [Arista DPPM – Store Procedure + Paginated report](Product-Traceability)  
-  *End-to-end lineage tracking from RM to downtime incidents.*
+  *Tracked DPPM at plant, supplier, and material levels to identify quality risks and support root-cause analysis.*
 
 ## Technical Expertise
 
