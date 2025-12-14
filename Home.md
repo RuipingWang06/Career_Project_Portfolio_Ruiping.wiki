@@ -1,4 +1,4 @@
-# Ruiping BI & Data Engineering Portfolio BE EDITING
+# Ruiping BI & Data Engineering Portfolio
 
 **BI professional** with 6+ years of experience delivering **enterprise-scale BI solutions**. 
 Expert in **Power BI**, **SQL**, and **data modeling**, with a strong ability to convert 
