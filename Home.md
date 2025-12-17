@@ -32,9 +32,9 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 ## Technical Notes
 
 - [Power BI Best Practices](Power-BI-Best-Practices)  
-- [DAX Patterns](DAX-Patterns)  
-- [SQL Validation](SQL-Validation-SOP)  
+- [SQL Optimization](SQL-Validation-SOP)  
 - [Report Validation](Report Validation)
+- [Report Optimization](Report Validation)
 - [Snowflake Modeling Notes](Snowflake-Modeling)  
 - [Python Metadata Pipeline](Python-ETL)
 
