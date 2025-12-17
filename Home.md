@@ -33,8 +33,8 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 
 - [Power BI Best Practices](Power-BI-Best-Practices)  
 - [SQL Optimization](SQL-Validation-SOP)  
-- [Report Validation](Report Validation)
-- [Report Optimization](Report Validation)
+- [Report Validation](Report-Validation)
+- [Report Optimization](Report-Validation)
 - [Snowflake Modeling Notes](Snowflake-Modeling)  
 - [Python Extract Power BI Metadata](Python-ETL)
 
