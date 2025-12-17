@@ -36,7 +36,7 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 - [Report Validation](Report Validation)
 - [Report Optimization](Report Validation)
 - [Snowflake Modeling Notes](Snowflake-Modeling)  
-- [Python Metadata Pipeline](Python-ETL)
+- [Python Extract Power BI Metadata](Python-ETL)
 
 # Contact Me
 * [LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/) 
