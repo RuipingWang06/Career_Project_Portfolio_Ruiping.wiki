@@ -20,7 +20,7 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 
 ## Technical Expertise
 
-- **Power BI (Modeling, DAX, M-parameters, UX)**  
+- **Power BI (Modeling, DAX, M-parameters, UX, UI)**  
 - **SQL / PL-SQL / Snowflake**  
 - **SSRS / Paginated Reports**  
 - **Data Modeling** 
