@@ -41,6 +41,10 @@ Designed and implemented the **ETL data flow** for the **PBIGOV** schema using *
 
 ## 7.Final Deliverables
 
+### Report:
+
+<img width="865" height="482" alt="image" src="https://github.com/user-attachments/assets/b38b1ed0-1817-4f02-b40d-253553d4a46d" />
+
 ## 8.Business Impact
 
 ## 9.Key Takeaways
@@ -50,9 +54,7 @@ Designed and implemented the **ETL data flow** for the **PBIGOV** schema using *
 
 
 
-#  **Report:** 
 
-<img width="865" height="482" alt="image" src="https://github.com/user-attachments/assets/b38b1ed0-1817-4f02-b40d-253553d4a46d" />
 
 
 
