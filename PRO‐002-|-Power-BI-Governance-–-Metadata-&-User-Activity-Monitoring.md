@@ -6,6 +6,8 @@ We built an **Azure-hosted Docker pipeline** where **Python** extracts metadata 
 
 These dashboards enable proactive monitoring of **usage**, **performance**, and **best-practice compliance**, helping identify **non-compliant workspaces**, diagnose **root-cause issues**, and drive **developer optimization**.
 
+## **1.Buiness Problem**
+
 # **Tasks**
 As a **Python/ETL developer**, I delivered 3 **Python** and 20 **ETL SQL scripts**, contributed to **data model design standards**, and helped establish **Snowflake development workflows** and **stored-procedure best practices**.
 
