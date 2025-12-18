@@ -16,17 +16,7 @@ As a **Python/ETL developer**, I delivered 3 **Python** and 20 **ETL SQL scripts
 
 ## 5.Technical Solution
 
-## 6.Challenges & Solutions
-
-## 7.Final Deliverables
-
-## 8.Business Impact
-
-## 9.Key Takeaways
-
-
-# **Code Snippet**
-
+### **Code Snippet**
 - [landing_config](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/code_snippet/landing_config.md)
 - [Landing_snowpipe](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/code_snippet/landing_snowpipe%20(json%20data).md)
 - [landing_stream](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/code_snippet/landing_stream.md)
@@ -38,14 +28,27 @@ As a **Python/ETL developer**, I delivered 3 **Python** and 20 **ETL SQL scripts
 - [confromed_view](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/code_snippet/confromed_view.md)
 - [pbigov_table](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/blob/main/code_snippet/pbigov_table.md)
 
-# **Scripts**
+### Python Scripts
 
-**Python Script:** Triggered the AIP process to extract and deliver metadata into AWS S3.
+Triggered the AIP process to extract and deliver metadata into AWS S3.
 <img width="1390" height="1008" alt="image" src="https://github.com/user-attachments/assets/d7fb4a95-2b4c-432d-b8c4-31798198d66b" />
 
-**Snowflake ETL SQL Development:**  
+### Snowflake ETL SQL Development
 Designed and implemented the **ETL data flow** for the **PBIGOV** schema using **Snowpipe**, **Streams**, **stored procedures**, and **views** to ingest and transform data from **AWS S3** into **Snowflake**.
 <img width="1348" height="905" alt="image" src="https://github.com/user-attachments/assets/1a663495-ce8c-4dd5-9bdf-b6687cb8a1d0" />
+
+## 6.Challenges & Solutions
+
+## 7.Final Deliverables
+
+## 8.Business Impact
+
+## 9.Key Takeaways
+
+
+
+
+
 
 #  **Report:** 
 
