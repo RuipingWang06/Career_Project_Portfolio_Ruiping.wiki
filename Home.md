@@ -9,7 +9,7 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 - [Global PO Lifecycle Model & Buyer Execution Metrics – Power BI Design](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/wiki/PRO_001_Buyer-Execution-Metrics-%E2%80%93-Global-PO-Lifecycle-Model)  
   *Accelerated PO execution tracking by 30–40%, cutting millions in avoidable costs across 100+ global plants.*
 
-- [Enterprise Power BI Governance & Metadata Platform – Python + AIP + Snowflake ETL Pipeline](PBIGOV-Migration)  
+- [Enterprise Power BI Governance & Metadata & User Activity Monitoring – Python + AIP + Snowflake ETL Pipeline](PBIGOV-Migration)  
   *Automated Power BI metadata extraction and governance, enabling enterprise-wide visibility into best-practice adoption and standardized reporting across 1,000+ reports.*
 
 - [Enterprise Product Traceability & Genealogy Analytics – Serial-Level 4B+ Rows Data](Product-Traceability)  
