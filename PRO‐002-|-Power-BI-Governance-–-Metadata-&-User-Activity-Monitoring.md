@@ -1,15 +1,29 @@
 # Meta Data — Power BI Governance Migration
 
-## **1.Project Overview**
+## 1.Project Overview
+
 This ongoing project is to improve visibility and governance across more than **1,000 Power BI reports** at Jabil. 
 We built an **Azure-hosted Docker pipeline** where **Python** extracts metadata via **Microsoft AIP**, loads it into **AWS S3**, and integrates it into **Snowflake models** to support centralized analytics.
 
 These dashboards enable proactive monitoring of **usage**, **performance**, and **best-practice compliance**, helping identify **non-compliant workspaces**, diagnose **root-cause issues**, and drive **developer optimization**.
 
-## **1.Buiness Problem**
+## 2.Buiness Problem
 
-# **Tasks**
+## 3.Roles & Responsibilities
 As a **Python/ETL developer**, I delivered 3 **Python** and 20 **ETL SQL scripts**, contributed to **data model design standards**, and helped establish **Snowflake development workflows** and **stored-procedure best practices**.
+
+## 4.Data Sources & Architecture
+
+## 5.Technical Solution
+
+## 6.Challenges & Solutions
+
+## 7.Final Deliverables
+
+## 8.Business Impact
+
+## 9.Key Takeaways
+
 
 # **Code Snippet**
 
