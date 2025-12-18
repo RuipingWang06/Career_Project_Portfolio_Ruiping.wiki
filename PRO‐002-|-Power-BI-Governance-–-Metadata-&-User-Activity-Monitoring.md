@@ -1,4 +1,4 @@
-# Meta Data — Power BI Governance
+# Meta Data — Power BI Governance Migration
 
 ## **1.Project Overview**
 This ongoing project is to improve visibility and governance across more than **1,000 Power BI reports** at Jabil. 
