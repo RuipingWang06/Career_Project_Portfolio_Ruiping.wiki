@@ -7,10 +7,10 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 ## Project Portfolio 
 
 - [Global PO Lifecycle Model & Buyer Execution Metrics – Power BI Design](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/wiki/PRO_001_Buyer-Execution-Metrics-%E2%80%93-Global-PO-Lifecycle-Model)  
-  *Accelerated PO execution tracking by 30–40%, cutting millions in avoidable costs across 100+ global plants.*
+  *Accelerated PO execution tracking by 30–40%, cutting millions in avoidable costs across 100+ plants.*
 
 - [Enterprise Power BI Governance & Metadata & User Activity Monitoring – Python + AIP + Snowflake ETL Pipeline](PBIGOV-Migration)  
-  *Automated Power BI metadata extraction and governance, enabling enterprise-wide visibility into best-practice adoption and standardized reporting across 1,000+ reports.*
+  *Identified reports that did not follow best practices across 100+ workspaces through metadata analysis, providing clear direction for company-wide report optimization and governance.*
 
 - [Enterprise Product Traceability & Genealogy Analytics – Serial-Level 4B+ Rows Data](Product-Traceability)  
   *Implemented product genealogy tracking from serial number to material lot, enabling failure analysis, quality investigations, and manufacturing process analysis across 10 plants.*
