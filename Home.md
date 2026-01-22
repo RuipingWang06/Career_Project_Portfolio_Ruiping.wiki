@@ -29,15 +29,6 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 - **Python ETL (AIP metadata → S3 → Snowflake)**  
 - **Data Governance**
 
-## Technical Notes
-
-- [Power BI Best Practices](Power-BI-Best-Practices)  
-- [SQL Optimization](SQL-Validation-SOP)  
-- [Report Validation](Report-Validation)
-- [Report Optimization](Report-Validation)
-- [Snowflake Modeling Notes](Snowflake-Modeling)  
-- [Python Extract Power BI Metadata](Python-ETL)
-
 # Contact Me
 * [LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/) 
 * **Phone: 917-385-8193** 
