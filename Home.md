@@ -25,10 +25,6 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 - **SSRS / Paginated Reports**  
 - **Data Modeling** 
 
-## Working Knowledge
-- **Python ETL (AIP metadata → S3 → Snowflake)**  
-- **Data Governance**
-
 # Contact Me
 * [LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/) 
 * **Phone: 917-385-8193** 
