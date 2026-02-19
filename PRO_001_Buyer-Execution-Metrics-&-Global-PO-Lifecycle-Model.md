@@ -77,7 +77,7 @@ Key business terms used throughout the report include:
 - Leveraged **Power Apps** to capture **unexecuted PO reasons**, enabling a **closed-loop PO execution workflow** and increasing **process transparency and operational efficiency**.
 
 ## **11. Room for Improvement**
-- The report contains **six 13-week summary tables** and **six current-week detail tables**, supported by several bridge tables, resulting in a highly **complex data model**.  
+- The data model contains **six 13-week summary tables** and **six current-week detail tables**, supported by several bridge tables, resulting in a highly **complex data model**.  
 - To optimize performance and simplify the model, I used the **TREATAS** DAX function to virtually relate tables, avoiding unnecessary or overly complex physical relationships.
 
 
