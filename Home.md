@@ -17,7 +17,6 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
   *Enabled failure analysis, product quality investigations, and manufacturing process analysis across 10 plants.*
 
 - [Supplier & Material Quality Performance Analytics (DPPM) – Store Procedure + Paginated report](Product-Traceability)  
-(https://github.com/RuipingWang06/Legacy_MES_Arista_DPPM/blob/main/sql/usp_GenerateDPPMReport.sql)
   *Tracked supplier DPPM metrics for external clients to identify quality risks and support root-cause analysis.*
 
 ## Technical Expertise
