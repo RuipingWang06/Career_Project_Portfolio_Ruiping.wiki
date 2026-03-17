@@ -12,18 +12,22 @@ Expert in **Power BI**, **SSRS**,**Paginated report**,**SQL**, and **data modeli
 - [Enterprise Power BI Governance & Metadata & User Activity Monitoring – Python + AIP + Snowflake ETL Pipeline](https://github.com/RuipingWang06/Career_Project_Portfolio_Ruiping/wiki/PRO_002_Power-BI-Governance-&-Metadata-&-User-Activity-Monitoring)
   *Provided clear direction for company-wide report optimization and governance across 100+ workspaces.*
 
-- [Enterprise Product Traceability & Genealogy Analytics – Serial-Level 4B+ Rows Data](Product-Traceability)  
+- [Enterprise Product Traceability & Genealogy Analytics – 4B+ Rows Data](Product-Traceability)  
   *Enabled failure analysis, product quality investigations, and manufacturing process analysis across 10 plants.*
 
-- [Supplier & Material Quality Performance Analytics (DPPM) – Store Procedure + Paginated report](https://github.com/RuipingWang06/Legacy_MES_Arista_DPPM) 
+- [Supplier & Material Quality Performance Analytics (DPPM) – SQL Server/Store Procedure + Agent + Paginated report](https://github.com/RuipingWang06/Legacy_MES_Arista_DPPM) 
   *Tracked supplier DPPM metrics for external clients to identify quality risks and support root-cause analysis.*
+
+- [When products start to go wrong - Python + PostgreSQl + Tableau](https://public.tableau.com/app/profile/ruiping.wang/viz/WhenProductStarttoGoWrong_third/RiskProductAnanlysis)
+  *Analyzed the customer review data to detect potential product risk*
 
 ## Technical Expertise
 
-- **Power BI (Modeling, DAX, M-parameters, RLS, Incremental Refresh, UX, UI)**  
+- **Power BI (Modeling, DAX, M-parameters, RLS, Incremental Refresh, UX, UI)** 
 - **SQL / PL-SQL / Snowflake**  
 - **SSRS / Paginated Reports**  
 - **Data Modeling** 
+- **Tableau** 
 
 # Contact Me
 * [LinkedIn](https://www.linkedin.com/in/ruiping-wang-ashleigh/) 
